@@ -89,7 +89,7 @@ An AI-based waste classification project exploring image-based identification of
 
 **B.Tech – Computer Science and Engineering (Cyber Security)**  
 Pragati Engineering College, Surampalem  
-CGPA: 9.1
+CGPA: 9.2
 
 **Diploma – Communication and Computer Networking**  
 Aditya College of Engineering and Technology, Surampalem  
