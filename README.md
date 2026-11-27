@@ -46,6 +46,7 @@ Data Structures & Algorithms · DBMS · Operating Systems · Computer Networks
 A six-class cyberbullying text classification project using a fine-tuned DistilBERT model, with a Streamlit interface for text and batch analysis.
 
 **Tech:** Python, PyTorch, Transformers, NLP, Streamlit
+[🌐 Live Demo](https://cyberbullyingdetection-4pnncpqdcxpcxlbx4uybaf.streamlit.app/)
 
 [GitHub Repository](https://github.com/SriAdityaVaishnaviKurre/CYBERBULLYING_DETECTION) · [Hugging Face Model](https://huggingface.co/KSAVaishnavi123/cyberbullying-distilbert)
 
